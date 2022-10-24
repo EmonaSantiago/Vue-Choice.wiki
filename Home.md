@@ -1,7 +1,7 @@
 Welcome to the Vue-Choice wiki!
 
 ## Navigeer door deze wiki heen. 
-* 📚 [Vue Leren]()
+* 📚 [Vue Leren](https://github.com/EmonaSantiago/Vue-Choice/wiki/%F0%9F%93%9A-Vue-Leren)
 * 📐 [Ontwerp]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
